@@ -6,5 +6,7 @@
 <body style="background-color: lightblue;">
     <h1>Proyecto de Katherin Palacio</h1>
     <p>Programando en notas como Alvaro :).</p>
+    <button>@Alvaro_Salazar</button>
+
 </body>
 </html>
