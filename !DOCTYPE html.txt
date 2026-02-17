@@ -3,9 +3,8 @@
 <head>
     <title>Mi Proyecto Git</title>
 </head>
-<body>
+<body style="background-color: lightblue;">
     <h1>Proyecto de Katherin Palacio</h1>
-	<p>Programando en notas como Alvaro :).</p>
+    <p>Programando en notas como Alvaro :).</p>
 </body>
 </html>
-
